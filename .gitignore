@@ -1,0 +1,17 @@
+# Secrets and credentials
+.env
+*.env
+credentials*
+*secret*
+*.pem
+
+# Data extracts
+*.csv
+*.xlsx
+*.parquet
+
+# Local config and editor files
+.vscode/
+*.log
+.DS_Store
+Thumbs.db
